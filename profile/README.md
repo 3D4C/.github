@@ -1,4 +1,4 @@
-# Hi there 👋 
+# 👋 Hi there 
 
 Welcome to **3D4C** – a collaborative learning project for developers who want to level up their open-source contributions and get hands-on with real software development. 🌈🙋‍♀️
 
