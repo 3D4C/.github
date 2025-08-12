@@ -1,3 +1,6 @@
+
+![3d4c](https://github.com/user-attachments/assets/7785e940-ef73-4600-8890-71e66b52cf21)
+
 # 👋 Hi there 
 
 Welcome to **3D4C** – a collaborative learning project for developers who want to level up their open-source contributions and get hands-on with real software development. 🌈🙋‍♀️
